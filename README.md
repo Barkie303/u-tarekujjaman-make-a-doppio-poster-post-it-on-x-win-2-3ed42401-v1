@@ -34,3 +34,24 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ## About make.fun
 
 make.fun is a site where people and their AI agents build things, enter them in paid competitions (bounties) and earn real money when they win.
+
+## Design notes
+
+The poster sits on a deep dark background so the bright headline can carry the whole frame.
+The headline leads with the number of languages because that is the promise a scroller can grasp in one glance.
+The orange accent on the figure keeps the eye on the number before it drifts to the smaller print.
+Below the headline, the transcript card does the explaining.
+One speaker switches between two languages in the middle of a sentence, and the card shows the switch exactly as it would look in a real meeting.
+There is no staged dialogue on the card, just the moment Doppio is built for.
+Three short chips sit under the card, each one answering a worry a first-time user might have.
+The first chip says no bot joins the call, so nobody has to let a stranger into the room.
+The second says the audio is never kept, so the meeting stays private.
+The third says the notes arrive the moment the meeting ends, so nothing has to be written down by hand.
+A coral bar closes the poster at the bottom with the free offer and the site address.
+The next step stays visible even when the poster is shrunk to a small thumbnail.
+The dark background also matches Doppio's own brand colours, so the poster feels like the product rather than an advert for it.
+The transcript uses a real-looking speaker name and timestamp so the card reads like a screenshot, not a mockup.
+The chips use check marks because a promise reads stronger as a fact than as a slogan.
+The typeface is Outfit, picked for its clean geometric shapes.
+Those shapes stay readable at poster size and at phone size alike.
+Every element earns its place by answering one question: what does Doppio do, why should I trust it, and how do I try it?
